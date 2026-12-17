@@ -1,0 +1,18 @@
+﻿Package: Newtonsoft.Json
+Version: 13.0.4
+Registration URL: https://api.nuget.org/v3/registration5-gz-semver2/newtonsoft.json/13.0.4.json
+Catalog URL: https://api.nuget.org/v3/catalog0/data/2025.09.16.08.17.17/newtonsoft.json.13.0.4.json
+Download URL: https://www.nuget.org/api/v2/package/Newtonsoft.Json/13.0.4
+Official package content URL: https://api.nuget.org/v3-flatcontainer/newtonsoft.json/13.0.4/newtonsoft.json.13.0.4.nupkg
+Expected SHA-256: f09081d457405baf35a973fa0c50d6bf272ed683f2568c5a620a49da952f6529
+Expected SHA-256 source: https://cgit.freebsd.org/ports/tree/sysutils/azure-pipelines-agent/distinfo
+Actual package SHA-256: f09081d457405baf35a973fa0c50d6bf272ed683f2568c5a620a49da952f6529
+Official expected SHA-512 (hex): 6d1faff84ff227a83b195dae5f0d8ead44a36187e32e438b0bc243e24092db79ac2daa672ad7493c1240ef97f01c7fbe12b21f7de22acd82132f102eaf82805c
+Official expected SHA-512 (Base64): bR+v+E/yJ6g7GV2uXw2OrUSjYYfjLkOLC8JD4kCS23msLapnKtdJPBJA75fwHH++ErIffeIqzYITLxAur4KAXA==
+Actual package SHA-512 (Base64): bR+v+E/yJ6g7GV2uXw2OrUSjYYfjLkOLC8JD4kCS23msLapnKtdJPBJA75fwHH++ErIffeIqzYITLxAur4KAXA==
+Expected package size (bytes): 2484726
+Official catalog package size (bytes): 2484726
+Actual package size (bytes): 2484726
+Extracted assembly SHA-256: f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75
+Extracted assembly path: security_prototypes/combined_sandbox/stage_d/packages/lib/net45/Newtonsoft.Json.dll
+Path note: normalized to a repository-relative path for portability; verified package and assembly hashes and byte counts are unchanged.

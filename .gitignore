@@ -1,0 +1,78 @@
+# Python environments, bytecode and test/build caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.egg-info/
+pip-wheel-metadata/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Node.js, Vite and TypeScript outputs
+node_modules/
+/frontend/dist/
+**/bin/
+**/obj/
+*.tsbuildinfo
+.vite/
+
+# ForgeAI runtime state and user workspace data (never upload local content)
+/data/
+/workspace/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Local virtual disks and generated VHD artifacts
+*.vhd
+*.vhdx
+*.avhdx
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local diagnostic build artifact; source and tests remain in the repository.
+/security_prototypes/combined_sandbox/stage_b/tests/StageBNativeLauncher-diagnostic.exe
+
+# Generated AppContainer build artifacts
+/security_prototypes/appcontainer/dist/

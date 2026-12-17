@@ -1,0 +1,27 @@
+# Workflow template only. GitHub Actions discovers workflows only under the
+# repository-root .github/workflows directory. Copy this file there to activate.
+name: AppContainer launcher build artifact
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-win-x64:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build launcher and checksum
+        shell: pwsh
+        working-directory: security_prototypes/appcontainer
+        run: .\build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AppContainerLauncher-win-x64
+          path: |
+            security_prototypes/appcontainer/dist/win-x64/AppContainerLauncher.exe
+            security_prototypes/appcontainer/dist/win-x64/AppContainerLauncher.exe.sha256
+          if-no-files-found: error
+          retention-days: 30
